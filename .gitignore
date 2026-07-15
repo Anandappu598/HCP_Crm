@@ -1,0 +1,30 @@
+# Python environment files
+backend/venv/
+backend/app/__pycache__/
+backend/app/database/__pycache__/
+__pycache__/
+*.pyc
+
+# Local database files
+backend/interactions.db
+backend/interactions.db-journal
+backend/interactions.db-shm
+backend/interactions.db-wal
+interactions.db
+
+# Frontend dependency files
+frontend/node_modules/
+node_modules/
+
+# Frontend builds
+frontend/dist/
+dist/
+
+# Local configuration files (contains API keys)
+backend/.env
+.env
+
+# Editor settings
+.vscode/
+.idea/
+.DS_Store
